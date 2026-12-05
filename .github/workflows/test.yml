@@ -28,7 +28,7 @@ jobs:
       - name: Test
         run: ./gradlew lintKotlin test --no-daemon
       - name: Create Test Report
-        uses: ctrf-io/github-test-reporter@c2e2997afb89a9a515d83121ce7499e272630446 # v1.4.0
+        uses: ctrf-io/github-test-reporter@15e755e3b91ecb55ad8f58428be50691d30d4c41 # v1.5.0
         if: ${{ !cancelled() }}
         with:
           report-path: ./**/test-results/**/*.xml
