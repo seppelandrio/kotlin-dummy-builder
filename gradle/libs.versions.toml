@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-kotlinter = "5.7.0"
+kotlinter = "5.7.1"
 jupiter = "6.1.3"
 jvm = "17"
 maven-publish = "0.37.0"
