@@ -1,7 +1,6 @@
 # Kotlin Dummy Builder
 
 [![version](https://img.shields.io/github/v/release/seppelandrio/kotlin-dummy-builder)](https://github.com/seppelandrio/kotlin-dummy-builder/releases)
-[![CI](https://github.com/seppelandrio/kotlin-dummy-builder/actions/workflows/test.yml/badge.svg)](https://github.com/seppelandrio/kotlin-dummy-builder/actions/workflows/test.yml)
 [![license](https://img.shields.io/github/license/seppelandrio/kotlin-dummy-builder?color=yellow)](https://www.apache.org/licenses/LICENSE-2.0)
 
 A lightweight Kotlin library for generating dummy objects based on reflection for testing and prototyping purposes.
