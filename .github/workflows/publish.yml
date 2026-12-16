@@ -5,7 +5,7 @@ on:
 jobs:
   publish:
     name: Release build and publish
-    runs-on: macOS-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Check version format
         run: |
